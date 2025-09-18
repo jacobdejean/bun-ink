@@ -1,0 +1,23 @@
+{
+  "name": "bun-ink",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch run index.tsx",
+    "build": "bun build ./index.tsx --compile --outfile ./dist/bun-ink",
+    "clean": "rm -rf dist && echo 'Done.'"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@inkjs/ui": "^2.0.0",
+    "ink": "^6.3.0",
+    "install": "^0.13.0",
+    "react": "^19.1.1"
+  }
+}
